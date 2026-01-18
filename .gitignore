@@ -1,0 +1,13 @@
+# Build directory
+build/
+
+# Generated waveforms
+*.vcd
+
+# Editor files
+.vscode/
+*.swp
+*~
+
+# OS files
+.DS_Store
